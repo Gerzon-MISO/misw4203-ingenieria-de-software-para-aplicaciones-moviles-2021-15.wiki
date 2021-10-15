@@ -1,8 +1,8 @@
-## Sobre el equipo
+# Sobre el equipo
 
-| Nombre | Horario de reuniones |
-| ------ | -------------------- |
-| La banda de los 4 | Jueves 6:30 p.m. |
+| Nombre |
+| ------ |
+| La banda de los 4 |
 
 ## Miembros del equipo
 
@@ -13,9 +13,11 @@
 | Nieto Zárate | Juan Carlos | jc.nieto@uniandes.edu.co | [@Juan](https://github.com/jc-nieto) | Developer |
 | Bautista González | Gerzon Guillermo | g.bautistag@uniandes.edu.co | [@Gerzon](https://github.com/Gerzon-MISO) | Scrum Master |
 
+*Nota: En caso de requerirse roles adicionales como PO, se modificara en entregas posteriores*
+
 # Contrato de Equipo: La banda de los 4
 
-*Nota: En caso de requerirse roles adicionales como PO, se modificara en entregas posteriores*
+
 
 ## Compromisos del equipo
 |No.|Categoría|Compromiso|Responsable|
