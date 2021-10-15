@@ -18,41 +18,51 @@
 # Contrato de Equipo: La banda de los 4
 
 
-
 ## Compromisos del equipo
+
 |No.|Categoría|Compromiso|Responsable|
 |---|----|----|----|
-|1|Puntualidad|Asistir sin falta a las reuniones en general, y hacerlo puntualmente|Todos|
-|2|Comunicación|Avisar con anticipación si alguien no puede asistir a una reunion a cierta hora. En caso de que todo el equipo esté de acuerdo, se puede modificar la hora de la reunión|Todos|
-|3|Comunicación|Utilizar los diferentes canales de comunicación sincrónicos o asincrónicos (correo, slack, celular, zoom y otros) para mantener contacto y realizar los trabajos.|Todos|
-|4|Colaboración|En caso de que alguno de los miembros del equipo tenga inconvenientes con el desarrollo de las actividades, se debe manifestar al equipo con el fin de contribuir entre todos al cumplimiento de la entrega.|Todos|
-|5|Ética|Se distribuirán las tareas equitativamente para asegurar el aprendizaje y reducir el "Burnout"|Todos|
-|6|Calidad del trabajo|Se manejaran todas las tareas de tal manera que se cumpla el criterio de definición de hecho|Todos|
+| 1 | Puntualidad | Asistir a las reuniones según los días establecidos en el contrato y hacerlo puntualmente. | Todos |
+| 2 | Comunicación | Avisar con anticipación si alguien no puede asistir a una reunión. En caso de que todo el equipo esté de acuerdo, se puede modificar la hora de la reunión. | Todos |
+| 3 | Comunicación | Utilizar los diferentes canales de comunicación sincrónicos o asincrónicos (correo, slack, celular y zoom) para mantener contacto y realizar las actividades. |Todos|
+| 4 | Colaboración | En caso de que alguno de los miembros del equipo tenga inconvenientes con el desarrollo de las actividades, se debe manifestar al equipo, con el fin de contribuir entre todos al cumplimiento de la entrega. | Todos |
+| 5 | Ética | Se distribuirán las tareas equitativamente para asegurar el aprendizaje y reducir el "Burnout" | Todos |
+| 6 | Calidad del trabajo | Se deben garantizar los criterios de evaluación, así como los criterios de aceptación  de las Historias de Usuario | Todos |
+
 ## Metodología de Trabajo
-Se utilizará SCRUM  con sus artefactos y etapas (Estimación, planeación, ejecución, demostración y retrospectiva). 
+
+Se utilizará como marco de trabajo ágil SCRUM, teniendo en cuenta los siguientes artefactos: 
+* Inception
+* Planning
+* Sprint (2 Semanas)
+* Review
+* Retrospective. 
+
 #### Frecuencia de Reuniones
-De 2 a 3 veces por semana. La tercera reunión sincrónica depende de la carga de trabajo o de las contingencias que se puedan presentar en el proyecto. Adicionalmente pueden realizarse más reuniones entre 2 integrantes del equipo.
+La frecuencia de reuniones sera de 2 a 3 veces por semana. La tercera reunión sincrónica dependerá de la carga de trabajo o de las contingencias que se puedan presentar en el proyecto.
 
 #### Días de Reunión
 El equipo se reunirá los días Lunes y Jueves. Para la tercera sera definida por el equipo en caso de una contingencia.
 
 #### Hora de Reunión
-4 de la tarde (4:00PM GMT+5) con posibilidad de flexibilizar el horario si ek equipo esta de acuerdo y se realiza el aviso con anticipación.
+La hora de reunión sera a las 4 de la tarde (4:00PM GMT+5), con posibilidad de flexibilizar el horario si el equipo esta de acuerdo y se realiza el aviso con anticipación.
 
 #### Forma de Reunión
-Se manejara como medio de comunicación "SLACK" (Síncrono/Asíncrono) y en caso de necesitar realizar grabaciones, se manejara "ZOOM" (Síncrono)
+Se manejara como medio de comunicación "Slack" (Síncrono/Asíncrono) y en caso de necesitar realizar grabaciones, se manejara la herramienta "Zoom" (Síncrono).
+
 # Gestión del trabajo
+
 #### Flujo de trabajo
-Se utilizará GitHub flow
+Se utilizará GitHub flow.
+
 #### Herramientas de trabajo
 
 Se propone el uso de las siguientes herramientas:
 
 |No.|Nombre|Uso|
 |----|----|----|
-|1|Jira|Gestion de product backlog, sprint backlog e historias de usuario|
-|2|Git/Github|Repositorio para manejar versiones y ramas del proyecto|
-|3|Wiki GitHub|Documentación general del proyecto|
-|4|Miro|En caso de necesitar realizar mapas de HU para facilitar el desarrollo o expansión del product backlog. También para realizar las retrospectivas de cada sprint|
-|5|Tablero Kanban de Jira|Para manejar el estado de las tareas de cada sprint|
+| 1 | Project/Github | Gestion de product backlog, sprint backlog. |
+| 2 | Git/Github | Repositorio para manejar código fuente, versiones y ramas del proyecto. |
+| 3 | Wiki GitHub | Documentación general del proyecto. |
+| 4 | Tablero Kanban/Github | Para manejar el estado de las tareas de cada sprint. |
 
