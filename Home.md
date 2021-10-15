@@ -42,7 +42,7 @@ Se utilizará como marco de trabajo ágil SCRUM, teniendo en cuenta los siguient
 La frecuencia de reuniones sera de 2 a 3 veces por semana. La tercera reunión sincrónica dependerá de la carga de trabajo o de las contingencias que se puedan presentar en el proyecto.
 
 #### Días de Reunión
-El equipo se reunirá los días Lunes y Jueves. Para la tercera sera definida por el equipo en caso de una contingencia.
+El equipo se reunirá los días Lunes y Jueves. Para la tercera sera definida por el equipo en caso de ser necesaria y conforme a la disponibilidad de los integrantes.
 
 #### Hora de Reunión
 La hora de reunión sera a las 4 de la tarde (4:00PM GMT+5), con posibilidad de flexibilizar el horario si el equipo esta de acuerdo y se realiza el aviso con anticipación.
