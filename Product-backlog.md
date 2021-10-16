@@ -4,8 +4,8 @@
   <tbody>
     <tr>
       <th>ID</th>
-      <th>Historia Usuario</th>
-      <th>Puntos HU</th>
+      <th>Historia de Usuario</th>
+      <th>PHU</th>
       <th>Sprint</th>
       <th>Tareas</th>
       <th>Responsable</th>
@@ -41,12 +41,12 @@
     </tr>
     <!--HU02-->
     <tr>
-      <td rowspan="5">HU02</td>
-      <td rowspan="5">HU</td>
-      <td rowspan="5">PHU</td>
-      <td rowspan="5">Sprint</td>
-      <td>Task 1</td>
-      <td>Owner 1</td>
+      <td rowspan="6">HU02</td>
+      <td rowspan="6">Consultar la información detallada de un álbum</td>
+      <td rowspan="6">5</td>
+      <td rowspan="6">1</td>
+      <td>Generación de la vista UI</td>
+      <td>Gerzon</td>
     </tr>
     <tr>
       <td>Task 2</td>
@@ -63,6 +63,10 @@
     <tr>
       <td>Task 5</td>
       <td>Owner 5</td>
+    </tr>
+    <tr>
+      <td>Task 6</td>
+      <td>Owner 6</td>
     </tr>
     <!--HU01-->
     <tr>
