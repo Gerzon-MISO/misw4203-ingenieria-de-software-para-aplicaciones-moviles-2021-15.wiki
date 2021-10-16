@@ -1,0 +1,1 @@
+Registro de la [Planning session](https://youtu.be/n72Acg_Qw10)
