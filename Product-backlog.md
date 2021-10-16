@@ -10,7 +10,7 @@
       <th>Tareas</th>
       <th>Responsable</th>
     </tr>
-<!--Hola-->
+    <!--Hola-->
     <tr>
       <td rowspan="5">ID</td>
       <td rowspan="5">HU</td>
@@ -18,6 +18,10 @@
       <td rowspan="5">Sprint</td>
       <td>Task</td>
       <td>Owner</td>
+    </tr>
+    <tr>
+      <td>Task 1</td>
+      <td>Owner 1</td>
     </tr>
   </tbody>
 </table>
