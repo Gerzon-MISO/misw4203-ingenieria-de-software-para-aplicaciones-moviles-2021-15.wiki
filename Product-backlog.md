@@ -34,8 +34,6 @@
 </tbody>
 </table>
 
-# 2. Contexto del problema
-
 
 # 4.Control de cambios
 <table>
