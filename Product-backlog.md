@@ -17,27 +17,27 @@
       <td rowspan="5">5</td>
       <td rowspan="5">1</td>
       <td>Generación de la vista UI</td>
-      <td>[@Juan]</td>
+      <td>Juan</td>
     </tr>
     <tr>
       <td>Crear la relación de la canción al album</td>
-      <td>[@Daniel](https://github.com/dlariosuniandes)</td>
+      <td>Daniel</td>
     </tr>
     <tr>
       <td>Obtener los albumes desde el backend</td>
-      <td>[@Daniel](https://github.com/dlariosuniandes)</td>
+      <td>Daniel</td>
     </tr>
     <tr>
       <td>Integración entre backend, modelo y vista</td>
-      <td>[@Daniel](https://github.com/dlariosuniandes)</td>
+      <td>Daniel</td>
     </tr>
     <tr>
       <td>Pruebas funcionales</td>
-      <td>[@Gerzon](https://github.com/Gerzon-MISO)</td>
+      <td>Gerzon</td>
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>[@Daniel](https://github.com/dlariosuniandes)</td>
+      <td>Daniel</td>
     </tr>
     <!--HU02-->
     <tr>
