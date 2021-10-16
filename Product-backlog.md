@@ -14,7 +14,7 @@
       <th>ID</th>
       <th>HU</th>
       <th>PHU</th>
-      <th>Sprint</th>
+      <th rowspan="5">Integrantes</th>
       <th>Task</th>
       <th>Owner</th>
     </tr>
