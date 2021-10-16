@@ -12,10 +12,10 @@
     </tr>
     <!--HU01-->
     <tr>
-      <td rowspan="5">HU01</td>
-      <td rowspan="5">Consultar catalogo de albumes</td>
-      <td rowspan="5">5</td>
-      <td rowspan="5">1</td>
+      <td rowspan="6">HU01</td>
+      <td rowspan="6">Consultar catalogo de albumes</td>
+      <td rowspan="6">5</td>
+      <td rowspan="6">1</td>
       <td>Generación de la vista UI</td>
       <td>Juan</td>
     </tr>
