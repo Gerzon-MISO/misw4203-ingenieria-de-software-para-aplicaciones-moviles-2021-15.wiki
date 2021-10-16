@@ -9,7 +9,15 @@
       <th>Sprint</th>
       <th>Tareas</th>
       <th>Responsable</th>
-    </tr> 
+    </tr>
+    <tr>
+      <th>ID</th>
+      <th>HU</th>
+      <th>PHU</th>
+      <th>Sprint</th>
+      <th>Task</th>
+      <th>Owner</th>
+    </tr>
   </tbody>
 </table>
 
