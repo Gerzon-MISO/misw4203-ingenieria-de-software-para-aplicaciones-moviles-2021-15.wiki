@@ -11,12 +11,12 @@
       <th>Responsable</th>
     </tr>
     <tr>
-      <th rowspan="5">ID</th>
-      <th rowspan="5">HU</th>
-      <th rowspan="5">PHU</th>
-      <th rowspan="5">Sprint</th>
-      <th>Task</th>
-      <th>Owner</th>
+      <td rowspan="5">ID</td>
+      <td rowspan="5">HU</td>
+      <td rowspan="5">PHU</td>
+      <td rowspan="5">Sprint</td>
+      <td>Task</td>
+      <td>Owner</td>
     </tr>
   </tbody>
 </table>
