@@ -4,7 +4,7 @@
   <tbody>
     <tr>
       <th>ID</th>
-      <th>Historia de Usuario</th>
+      <th>Historia Usuario</th>
       <th>Puntos HU</th>
       <th>Sprint</th>
       <th>Tareas</th>
@@ -17,7 +17,7 @@
       <td rowspan="5">5</td>
       <td rowspan="5">1</td>
       <td>Generación de la vista UI</td>
-      <td>[@Juan](https://github.com/jc-nieto)</td>
+      <td>[@Juan]</td>
     </tr>
     <tr>
       <td>Crear la relación de la canción al album</td>
