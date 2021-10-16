@@ -11,10 +11,10 @@
       <th>Responsable</th>
     </tr>
     <tr>
-      <th>ID</th>
-      <th>HU</th>
-      <th>PHU</th>
-      <th rowspan="5">Integrantes</th>
+      <th rowspan="5">ID</th>
+      <th rowspan="5">HU</th>
+      <th rowspan="5">PHU</th>
+      <th rowspan="5">Sprint</th>
       <th>Task</th>
       <th>Owner</th>
     </tr>
