@@ -70,10 +70,10 @@
     </tr>
     <!--HU03-->
     <tr>
-      <td rowspan="5">HU03</td>
-      <td rowspan="5">Consultar el listado de artistas</td>
-      <td rowspan="5">3</td>
-      <td rowspan="5">2</td>
+      <td rowspan="6">HU03</td>
+      <td rowspan="6">Consultar el listado de artistas</td>
+      <td rowspan="6">3</td>
+      <td rowspan="6">2</td>
       <td>Generación de la vista UI</td>
       <td>Edgar</td>
     </tr>
