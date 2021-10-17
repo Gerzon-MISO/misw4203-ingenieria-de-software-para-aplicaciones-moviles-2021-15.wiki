@@ -1,6 +1,6 @@
 # Product Backlog:
 
-Enlace a SharePoint de la [Calculo de velocidad y Planning](https://uniandes-my.sharepoint.com/:x:/g/personal/g_bautistag_uniandes_edu_co/Eaob1N15k75LvZGn4ZDdSyEBoLOAZrDHsFxzM3cr1TB-Wg?e=bgVfQP)
+Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sharepoint.com/:x:/g/personal/g_bautistag_uniandes_edu_co/Eaob1N15k75LvZGn4ZDdSyEBoLOAZrDHsFxzM3cr1TB-Wg?e=bgVfQP)
 
 <table>
   <tbody>
