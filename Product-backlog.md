@@ -66,7 +66,7 @@
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Gerzon y Edgar</td>
+      <td>Gerzon/Edgar</td>
     </tr>
     <!--HU03-->
     <tr>
@@ -95,32 +95,36 @@
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Edgar y Gerzon</td>
+      <td>Edgar/Gerzon</td>
     </tr>
-    <!--HU01-->
+    <!--HU05-->
     <tr>
-      <td rowspan="5">ID</td>
-      <td rowspan="5">HU</td>
-      <td rowspan="5">PHU</td>
-      <td rowspan="5">Sprint</td>
-      <td>Task 1</td>
-      <td>Owner 1</td>
-    </tr>
-    <tr>
-      <td>Task 2</td>
-      <td>Owner 2</td>
+      <td rowspan="6">HU05</td>
+      <td rowspan="6">Consultar listado de coleccionistas</td>
+      <td rowspan="6">5</td>
+      <td rowspan="6">2</td>
+      <td>Generación de la vista UI</td>
+      <td>Edgar/Juan</td>
     </tr>
     <tr>
-      <td>Task 3</td>
-      <td>Owner 3</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Daniel</td>
     </tr>
     <tr>
-      <td>Task 4</td>
-      <td>Owner 4</td>
+      <td>Obtener los coleccionistas desde el backend</td>
+      <td>Daniel</td>
     </tr>
     <tr>
-      <td>Task 5</td>
-      <td>Owner 5</td>
+      <td>Integración entre backend, modelo y vista</td>
+      <td>Daniel</td>
+    </tr>
+    <tr>
+      <td>Pruebas funcionales</td>
+      <td>Juan</td>
+    </tr>
+    <tr>
+      <td>Integración de la rama feature a develop</td>
+      <td>Daniel</td>
     </tr>
     <!--HU01-->
     <tr>
