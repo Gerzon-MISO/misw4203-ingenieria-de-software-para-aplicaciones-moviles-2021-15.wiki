@@ -184,55 +184,63 @@
       <td>Integración de la rama feature a develop</td>
       <td>Juan/Gerzon</td>
     </tr>
-    <!--HU01-->
+    <!--HU06-->
     <tr>
-      <td rowspan="5">ID</td>
-      <td rowspan="5">HU</td>
-      <td rowspan="5">PHU</td>
-      <td rowspan="5">Sprint</td>
-      <td>Task 1</td>
-      <td>Owner 1</td>
+      <td rowspan="6">HU06</td>
+      <td rowspan="6">Consultar información detallada de coleccionista</td>
+      <td rowspan="6">3</td>
+      <td rowspan="6">3</td>
+      <td>Generación de la vista UI</td>
+      <td>Gerzon</td>
     </tr>
     <tr>
-      <td>Task 2</td>
-      <td>Owner 2</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Daniel</td>
     </tr>
     <tr>
-      <td>Task 3</td>
-      <td>Owner 3</td>
+      <td>Obtener los albumes desde el backend</td>
+      <td>Daniel</td>
     </tr>
     <tr>
-      <td>Task 4</td>
-      <td>Owner 4</td>
+      <td>Integración entre backend, modelo y vista</td>
+      <td>Daniel</td>
     </tr>
     <tr>
-      <td>Task 5</td>
-      <td>Owner 5</td>
-    </tr>
-    <!--HU01-->
-    <tr>
-      <td rowspan="5">ID</td>
-      <td rowspan="5">HU</td>
-      <td rowspan="5">PHU</td>
-      <td rowspan="5">Sprint</td>
-      <td>Task 1</td>
-      <td>Owner 1</td>
+      <td>Pruebas funcionales</td>
+      <td>Gerzon</td>
     </tr>
     <tr>
-      <td>Task 2</td>
-      <td>Owner 2</td>
+      <td>Integración de la rama feature a develop</td>
+      <td>Gerzon/Daniel</td>
+    </tr>
+    <!--HU07-->
+    <tr>
+      <td rowspan="6">HU07</td>
+      <td rowspan="6">Crear album</td>
+      <td rowspan="6">8</td>
+      <td rowspan="6">3</td>
+      <td>Generación de la vista UI</td>
+      <td>Juan</td>
     </tr>
     <tr>
-      <td>Task 3</td>
-      <td>Owner 3</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Edgar</td>
     </tr>
     <tr>
-      <td>Task 4</td>
-      <td>Owner 4</td>
+      <td>Realizar la creación del album desde el backend</td>
+      <td>Edgar</td>
     </tr>
     <tr>
-      <td>Task 5</td>
-      <td>Owner 5</td>
+      <td>Integración entre backend, modelo y vista</td>
+      <td>Edgar</td>
+    </tr>
+    <tr>
+      <td>Pruebas funcionales</td>
+      <td>Gerzon</td>
+    </tr>
+    <tr>
+      <td>Integración de la rama feature a develop</td>
+      <td>Juan/Edgar</td>
     </tr>
   </tbody>
 </table>
