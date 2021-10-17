@@ -49,24 +49,24 @@
       <td>Gerzon</td>
     </tr>
     <tr>
-      <td>Task 2</td>
-      <td>Owner 2</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Edgar</td>
     </tr>
     <tr>
-      <td>Task 3</td>
-      <td>Owner 3</td>
+      <td>Obtener el detalle del álbum backend</td>
+      <td>Edgar</td>
     </tr>
     <tr>
-      <td>Task 4</td>
-      <td>Owner 4</td>
+      <td>Integración entre backend, modelo y vista</td>
+      <td>Edgar</td>
     </tr>
     <tr>
-      <td>Task 5</td>
-      <td>Owner 5</td>
+      <td>Pruebas funcionales</td>
+      <td>Juan</td>
     </tr>
     <tr>
-      <td>Task 6</td>
-      <td>Owner 6</td>
+      <td>Integración de la rama feature a develop</td>
+      <td>Gerzon y Edgar</td>
     </tr>
     <!--HU01-->
     <tr>
