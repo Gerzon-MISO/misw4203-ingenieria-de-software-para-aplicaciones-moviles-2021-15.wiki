@@ -155,30 +155,34 @@
       <td>Integración de la rama feature a develop</td>
       <td>Edgar/Juan</td>
     </tr>
-    <!--HU01-->
+    <!--HU04-->
     <tr>
-      <td rowspan="5">ID</td>
-      <td rowspan="5">HU</td>
-      <td rowspan="5">PHU</td>
-      <td rowspan="5">Sprint</td>
-      <td>Task 1</td>
-      <td>Owner 1</td>
+      <td rowspan="6">HU04</td>
+      <td rowspan="6">Consultar la información detallada de un artista</td>
+      <td rowspan="6">3</td>
+      <td rowspan="6">3</td>
+      <td>Generación de la vista UI</td>
+      <td>Gerzon</td>
     </tr>
     <tr>
-      <td>Task 2</td>
-      <td>Owner 2</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Juan</td>
     </tr>
     <tr>
-      <td>Task 3</td>
-      <td>Owner 3</td>
+      <td>Obtener el detalle de un artista desde el backend</td>
+      <td>Juan</td>
     </tr>
     <tr>
-      <td>Task 4</td>
-      <td>Owner 4</td>
+      <td>Integración entre backend, modelo y vista</td>
+      <td>Juan</td>
     </tr>
     <tr>
-      <td>Task 5</td>
-      <td>Owner 5</td>
+      <td>Pruebas funcionales</td>
+      <td>Gerzon</td>
+    </tr>
+    <tr>
+      <td>Integración de la rama feature a develop</td>
+      <td>Juan/Gerzon</td>
     </tr>
     <!--HU01-->
     <tr>
