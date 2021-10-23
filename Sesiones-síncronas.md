@@ -10,4 +10,4 @@ En el siguiente vídeo se deja registro detallado de la [Planning session](https
 
 En esta semana los integrantes del grupo se reúnen para definir los compromisos de la semana basados en las actividades pendientes, según los entregables de la etapa de inception.  
 
-En la siguiente acta se deja registro detallado de la [Sesión de seguimiento](./files/Acta_de_reunión_de_equipo.pdf)
+En la siguiente acta se deja registro detallado de la [Sesión de seguimiento](./files/acta_de_reunion_semana_2 "Acta de reunión semana 2")
