@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Inception](Visión-del-Proyecto)
-  - [Sesiones](Planning-session)
+  - [Sesiones síncronas](Planning-session)
   - [Product backlog](Product-backlog)
   - [Diseño de UI](Diseño-de-UI)
 - [Sprint 1](Sprint-1)
