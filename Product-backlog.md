@@ -1,4 +1,3 @@
-# Product Backlog:
 
 Para la construcción del backlog, se tuvierón en cuenta las Historias de Usuario priorizadas por el negocio. El equipo realizó el detalle de actividades de una historia de usuario base, lo que nos permitió realizar el calculo de la velocidad del equipo, para posteriormente realizar la planeación relativa del product backlog haciendo uso de la herramienta Poker Planning. 
 
