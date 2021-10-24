@@ -6,7 +6,6 @@ Link a **figma** con los [prototipos navegables](https://www.figma.com/proto/Dor
 | -- | -- | -- |
 | HU01 | Consultar catálogo de álbumes | ![HU01_List_Albumes](./images/list_albums.png) |
 | HU02 | Consultar la información detallada de un álbum | ![HU02_Detail_Albumes](./images/album_detail.png) |
-
 | HU03 | Consultar el listado de artistas | ![HU03_List_Artist](./images/list_artist.png) |
 | HU04 | Consultar la información detallada de un artista | ![HU04_Detail_Artist](./images/artist_detail.png) |
 | HU05 | Consultar listado de coleccionistas | ![HU05_List_Collector](./images/list_collector.png) |
