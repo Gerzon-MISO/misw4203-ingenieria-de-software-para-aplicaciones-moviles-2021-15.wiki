@@ -1,8 +1,8 @@
 # Sobre el equipo
 
-| Nombre |
-| ------ |
-| La banda de los 4 |
+| Equipo | Nombre |
+| ------ | ------ |
+| 6 | La banda de los 4 |
 
 ## Miembros del equipo
 
