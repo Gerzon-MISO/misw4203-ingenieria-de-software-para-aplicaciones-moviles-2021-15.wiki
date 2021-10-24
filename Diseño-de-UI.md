@@ -1,4 +1,3 @@
-# Diseño UI
 
 Para le versión navegable de visite el siguiente link a **figma** con los [prototipos navegables](https://www.figma.com/proto/DorV9iEYqdI65jMtnYHKmE/Vinilos?node-id=3%3A23&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=3%3A23)
 
