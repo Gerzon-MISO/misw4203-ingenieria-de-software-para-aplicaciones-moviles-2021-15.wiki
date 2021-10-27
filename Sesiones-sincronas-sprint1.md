@@ -1,12 +1,14 @@
-# Semana 1
+# Sprint 1
 
-El equipo se reunió para la realización de la planeación de los tres Springs definidos en el proyecto, teniendo en cuenta la priorización de las Historias de Usuario en el Backlog.
+## Semana 1
 
-Se toma como referencia las actividades identificadas en la Historia de usuario base, las cuales son genéricas y de alto nivel, debido a la incertidumbre en el esfuerzo y las actividades a realizar en la construcción para una aplicación android, teniendo en cuenta que el lenguaje Kotlin es desconocido para los integrantes del equipo.
+El equipo se reunió en varias ocasiones durante la iteración, a continuación se detallan los eventos realizados:
 
-En el siguiente vídeo se deja registro detallado de la [Planning session](https://youtu.be/n72Acg_Qw10)
+1. Reunión semanal del Lunes - [Acta reunión equipo](./files/acta_de_reunion_semana_2.pdf "Acta de reunión semana 2")
+2. Sesión de Sprint Planning - [Video planning session](https://youtu.be/n72Acg_Qw10)
 
-# Semana 2
+
+## Semana 2
 
 En esta semana los integrantes del grupo se reúnen para definir los compromisos de la semana basados en las actividades pendientes, según los entregables de la etapa de inception.  
 
