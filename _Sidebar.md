@@ -10,4 +10,8 @@
   - [Sesiones síncronas](Sesiones-sincronas-sprint1)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint1)
 - [Sprint 2](Sprint-2)
+  - [Sesiones síncronas](Sesiones-sincronas-sprint2)
+  - [Estrategia de pruebas](Estrategia-pruebas-sprint2)
 - [Sprint 3](Sprint-3)
+  - [Sesiones síncronas](Sesiones-sincronas-sprint3)
+  - [Estrategia de pruebas](Estrategia-pruebas-sprint3)
