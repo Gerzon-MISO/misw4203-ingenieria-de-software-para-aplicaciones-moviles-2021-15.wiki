@@ -3,3 +3,13 @@ Para la realización de la retrospectiva de la iteración de Inception, nos basa
 Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lnw3qqE=/)
 
 ## Resultados:
+![Retrospectiva](./images/retrospective-starfish.jpg)
+
+### Compromisos.
+* Comunicación de inconvenientes de forma oportuna.
+* Realizar sesiones de pair programming para la implementación de la HU01 y HU02.
+
+
+### Acciones de mejora.
+* Abstraer mejor las tareas necesarias para realizar una HU y no dejarlas tan generalizadas.
+* Estructurar las reuniones para que estas sean mas efectivas, definiendo temas a tratar y checklist de actividades.
