@@ -1,1 +1,1 @@
-TO DO :+1: 
+Documento de estrategia de pruebas
