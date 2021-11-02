@@ -1,6 +1,7 @@
 ### Menú
 
 - [Home](Home)
+- [Flujo de trabajo](Workflow)
 - [Inception](Visión-del-Proyecto)
   - [Sesiones síncronas](Sesiones-sincronas)
   - [Product backlog](Product-backlog)
