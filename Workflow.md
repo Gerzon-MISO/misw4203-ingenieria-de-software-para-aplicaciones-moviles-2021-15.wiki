@@ -12,10 +12,10 @@ El objetivo de esta sección es proveer la información del flujo de trabajo aco
 
 | Nombre rama | Propósito |
 |---|---|
-| main | [Rama permante] Rama principal del proyecto, en esta rama ira el código que genera la aplicación en entorno de producción. |
+| main | [Rama permanente] Rama principal del proyecto, en esta rama ira el código que genera la aplicación en entorno de producción. |
 | hotfix | [Rama temporal] Rama para la solución de incidentes identificados en el ambiente de producción. |
-| release | [Rama temporal] Rama para integrar las entregas de funcionalidades listas para ser entregadas al usuario final, aquí se  pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código. |
-| develop | [Rama permante] Rama base de donde se deben integrar las nuevas funcionalidades desarrollas en cada feature. |
+| release | [Rama temporal] Rama para integrar las funcionalidades construidas y listas para ser entregadas al usuario final, aquí se  pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código. |
+| develop | [Rama permanente] Rama base de donde se deben integrar las nuevas funcionalidades desarrollas en cada feature. |
 | feature | [Rama temporal] Rama sobre la cual se realizaran la implementación de funcionalidades o historias de usuarios. Esta rama se genera en ambientes de desarrollo locales. |
 
 ### Flujo
