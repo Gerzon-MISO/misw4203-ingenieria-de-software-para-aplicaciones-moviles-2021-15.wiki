@@ -7,6 +7,6 @@ El equipo se reunió en varias ocasiones durante la primera semana del sprint 1,
 
 # Semana 4
 
-En esta semana los integrantes del grupo nos reunimos, para definir los compromisos de la semana basados en las tareas pendientes del sprint y de esta manea lograr el objetivo trazado por el equipo.  
+En esta semana los integrantes del grupo nos reunimos, para definir los compromisos de la semana basados en las tareas pendientes del sprint y de esta manera lograr el objetivo trazado por el equipo.  
 
 En la siguiente acta se deja registro detallado de la [Sesión de seguimiento](./files/acta_de_reunion_semana_4.pdf "Acta de reunión semana 4")
