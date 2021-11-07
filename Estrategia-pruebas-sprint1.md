@@ -1,1 +1,1 @@
-[Documento de estrategia de pruebas](./files/estrategia_de_pruebas_sprint1_v1.pdf "Estrategia de pruebas"
+[Documento de estrategia de pruebas](./files/estrategia_de_pruebas_sprint1_v1.pdf "Estrategia de pruebas")
