@@ -8,7 +8,7 @@ Enlace al [vídeo](https://youtu.be/jPxkk8Dsc50)
 
 ## Pruebas E2E con Espresso
 
-Se realizan las pruebas E2E con Espresso con resultados atisfactorios, obteniendo las siguientes evidencias.
+Se realizan las pruebas E2E con Espresso con resultados satisfactorios, obteniendo las siguientes evidencias.
 
 
 
