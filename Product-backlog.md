@@ -109,7 +109,7 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td rowspan="6">5</td>
       <td rowspan="6">2</td>
       <td>Generación de la vista UI</td>
-      <td>Daniel Larios/Juan</td>
+      <td>Daniel Larios</td>
     </tr>
     <tr>
       <td>Generación del modelo de la vista.</td>
