@@ -166,6 +166,8 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td rowspan="6">Performance y Perfilamiento (Actividad Transversal)</td>
       <td rowspan="6">3</td>
       <td rowspan="6">2</td>
+    </tr>
+    <tr>
       <td>Pruebas de desempeño</td>
       <td>Edgar Luna</td>
     </tr>
