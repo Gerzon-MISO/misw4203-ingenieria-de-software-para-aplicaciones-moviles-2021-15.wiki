@@ -14,4 +14,4 @@ Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lj3D
 * Abstraer mejor las tareas necesarias para realizar una HU y no dejarlas tan generalizadas.
 * Estructurar las reuniones para que estas sean mas efectivas, definiendo temas a tratar y checklist de actividades.
 
-# burn down chart
+# Burn down chart
