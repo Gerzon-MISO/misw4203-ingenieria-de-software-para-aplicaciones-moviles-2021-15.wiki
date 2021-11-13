@@ -161,17 +161,17 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td>Gerzon Bautista</td>
     </tr>
     <!--TV01-->
-    <tr>
-      <td rowspan="6">TV01</td>
-      <td rowspan="6">Performance y Perfilamiento (Actividad Transversal)</td>
-      <td rowspan="6">3</td>
+        <tr>
+      <td rowspan="6">HU08</td>
+      <td rowspan="6">Asociar tracks a un album</td>
+      <td rowspan="6">5</td>
       <td rowspan="6">2</td>
-      <td>Pruebas de desempeño</td>
-      <td>Edgar Luna</td>
+      <td>Generación de la vista UI</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <tr>
-      <td>Micro-Optimizaciones</td>
-      <td>Edgar Luna</td>
+      <td>Generación del modelo de la vista.</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <!--HU04-->
     <tr>
