@@ -1,4 +1,4 @@
-# Semana 6
+# Semana 5
 
 El equipo se reunió en varias ocasiones durante la primera semana del sprint 2, realizando las siguientes eventos con su respectivo registro:
 
