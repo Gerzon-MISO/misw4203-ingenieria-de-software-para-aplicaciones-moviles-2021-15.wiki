@@ -80,27 +80,27 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td rowspan="6">3</td>
       <td rowspan="6">2</td>
       <td>Generación de la vista UI</td>
-      <td>Edgar</td>
+      <td>Juan Carlos</td>
     </tr>
     <tr>
       <td>Generación del modelo de la vista.</td>
-      <td>Gerzon</td>
+      <td>Juan Carlos</td>
     </tr>
     <tr>
       <td>Obtener los artistas desde el backend</td>
-      <td>Gerzon</td>
+      <td>Juan Carlos</td>
     </tr>
     <tr>
       <td>Integración entre backend, modelo y vista</td>
-      <td>Gerzon</td>
+      <td>Juan Carlos</td>
     </tr>
     <tr>
       <td>Pruebas funcionales</td>
-      <td>Daniel</td>
+      <td>Edgar</td>
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Edgar/Gerzon</td>
+      <td>Juan Carlos/td>
     </tr>
     <!--HU05-->
     <tr>
@@ -109,27 +109,27 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td rowspan="6">5</td>
       <td rowspan="6">2</td>
       <td>Generación de la vista UI</td>
-      <td>Edgar/Juan</td>
+      <td>Daniel Larios/Juan</td>
     </tr>
     <tr>
       <td>Generación del modelo de la vista.</td>
-      <td>Daniel</td>
+      <td>Daniel Larios</td>
     </tr>
     <tr>
       <td>Obtener los coleccionistas desde el backend</td>
-      <td>Daniel</td>
+      <td>Daniel Larios</td>
     </tr>
     <tr>
       <td>Integración entre backend, modelo y vista</td>
-      <td>Daniel</td>
+      <td>Daniel Larios</td>
     </tr>
     <tr>
       <td>Pruebas funcionales</td>
-      <td>Juan</td>
+      <td>Edgar</td>
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Edgar/Juan/Daniel</td>
+      <td>Daniel Larios</td>
     </tr>
     <!--HU08-->
     <tr>
@@ -138,27 +138,27 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td rowspan="6">5</td>
       <td rowspan="6">2</td>
       <td>Generación de la vista UI</td>
-      <td>Edgar</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <tr>
       <td>Generación del modelo de la vista.</td>
-      <td>Juan</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <tr>
       <td>Crear la relación de la canción al album</td>
-      <td>Juan</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <tr>
       <td>Integración entre backend, modelo y vista</td>
-      <td>Juan</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <tr>
       <td>Pruebas funcionales</td>
-      <td>Daniel</td>
+      <td>Edgar</td>
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Edgar/Juan</td>
+      <td>Gerzon Bautista</td>
     </tr>
     <!--HU04-->
     <tr>
