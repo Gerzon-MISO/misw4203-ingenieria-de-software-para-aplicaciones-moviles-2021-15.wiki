@@ -160,14 +160,12 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
       <td>Integración de la rama feature a develop</td>
       <td>Gerzon Bautista</td>
     </tr>
-<!--TV01-->
+    <!--TV01-->
     <tr>
       <td rowspan="6">TV01</td>
       <td rowspan="6">Performance y Perfilamiento (Actividad Transversal)</td>
       <td rowspan="6">3</td>
       <td rowspan="6">2</td>
-    </tr>
-    <tr>
       <td>Pruebas de desempeño</td>
       <td>Edgar Luna</td>
     </tr>
