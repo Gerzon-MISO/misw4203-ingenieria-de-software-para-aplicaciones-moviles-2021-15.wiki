@@ -12,6 +12,7 @@
   - [Diseño arquitectónico](Diseño-arquitectonico)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint1)
   - [Resultados estrategia de pruebas](Resultados-estrategia-sprint1)
+  - [Retrospectiva](Retrospectiva-Sprint-1)
 - [Sprint 2](Sprint-2)
   - [Sesiones síncronas](Sesiones-sincronas-sprint2)
   - [Diseño arquitectónico](Diseño-arquitectonico-sprint-2)
