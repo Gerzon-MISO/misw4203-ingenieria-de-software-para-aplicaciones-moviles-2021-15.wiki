@@ -100,7 +100,7 @@ Enlace a SharePoint del [Calculo de velocidad y Planning](https://uniandes-my.sh
     </tr>
     <tr>
       <td>Integración de la rama feature a develop</td>
-      <td>Juan Carlos/td>
+      <td>Juan Carlos</td>
     </tr>
     <!--HU05-->
     <tr>
