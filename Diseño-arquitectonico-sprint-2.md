@@ -14,8 +14,8 @@
 
 ## Modelo de Datos
 
-![Modelo de Datos](./images/diagrama_ui.jpg)
+![Modelo de Datos](./images/diagrama_clases.png)
 
 ## Modelo de GUI
 
-![Diseño arquitectónico](./images/diseno_arquitectonico_2.png)
+![Diseño arquitectónico](./images/diagrama_ui.jpg)
