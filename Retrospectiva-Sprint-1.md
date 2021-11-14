@@ -15,4 +15,4 @@ Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lj3D
 * Estructurar las reuniones para que estas sean mas efectivas, definiendo temas a tratar y checklist de actividades.
 
 # Burn down chart
-![Retrospectiva](./images/burndown _sprint_1.jpg)
+![Retrospectiva](./images/burndown_sprint_1.jpg)
