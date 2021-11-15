@@ -1,1 +1,1 @@
-TO DO :+1: 
+[Documento de estrategia de pruebas](./files/estrategia_de_pruebas_sprint2.pdf "Estrategia de pruebas")
