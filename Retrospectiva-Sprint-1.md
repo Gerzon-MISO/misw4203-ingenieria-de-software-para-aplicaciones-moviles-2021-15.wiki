@@ -6,13 +6,13 @@ Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lj3D
 ![Retrospectiva](./images/retrospective-starfish_2.jpg)
 
 ### Compromisos.
-* Comunicación de inconvenientes de forma oportuna.
-* Realizar sesiones de pair programming para la implementación de la HU01 y HU02.
+* Uso correcto del Tablero de Github para llevar un mejor tracking de las actividades y en que momento cambian de estado. Ej. Cerrar Issues en Done.
+* Realizar entregas parciales tempranas, para evitar que se acumulen al final de la semana.
 
 
 ### Acciones de mejora.
-* Abstraer mejor las tareas necesarias para realizar una HU y no dejarlas tan generalizadas.
-* Estructurar las reuniones para que estas sean mas efectivas, definiendo temas a tratar y checklist de actividades.
+* Acotar tiempos y días en los que se puede realizar la reunión asíncrona y no dejar el horario abierto.
+* Realizar una mejor distribución de actividades entre los integrantes al momento de la planeación.
 
 # Burn down chart
 ![Retrospectiva](./images/burndown_sprint_1.jpg)
