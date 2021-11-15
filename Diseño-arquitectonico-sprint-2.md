@@ -2,7 +2,7 @@
 
 ## Diseño arquitectónico
 
-![Diseño arquitectónico](./images/diseno_arquitectonico_1.png)
+![Diseño arquitectónico](./images/diseno_arquitectonico_2.png)
 
 ## Diagrama de contexto
 
