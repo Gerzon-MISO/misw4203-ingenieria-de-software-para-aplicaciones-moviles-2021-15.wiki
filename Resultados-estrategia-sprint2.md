@@ -41,7 +41,9 @@ Enlace al [vídeo](https://youtu.be/FiIgqdVSX8c)
 
 ## Pruebas E2E con Espresso
 
-TODO
+Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las HU03 (Lista de artistas), HU05 (Lista de colecionistas) y HU08 (Asociar un track a un álbum), obteniendo las siguientes evidencias sobre la ejecución en el IDE. 
+
+Enlace al [vídeo](https://youtu.be/XainpCz0l5k)
 
 ## Pruebas de Perfilamiento
 
@@ -85,7 +87,6 @@ La aplicación se ve penalizada en aspectos como la Memoria y Red cuando las lis
 - Optimizar el uso de imágenes en las listas en tamaño y también en la librería Picasso.
 - Aplicar Corrutinas en las listas donde se prevee tener una grand cantidad de Items como Coleccionistas y Álbumes.
 - Fixes en el Uso de los Scrollview que se encuentran anidados ya que con pocos items la lista no scrollea de manera correcta y se sospecha que esto también puede causar problemas de rendimiento con una lista mas grande.
-
 
 
 | No Issue | Nombre Issue |Link|
