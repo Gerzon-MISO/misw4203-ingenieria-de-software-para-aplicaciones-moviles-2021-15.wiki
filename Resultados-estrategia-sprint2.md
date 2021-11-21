@@ -13,7 +13,7 @@ Enlace al [vídeo](https://youtu.be/FiIgqdVSX8c)
 
 * Para estas pruebas se utilizo la plataforma de servicios en la nube Firebase. En la cual se introdujo el APK de la versión 2 de la aplicación.
 
-* Se escogio como dispositivo uno de caracteristicas virtuales con nivel de API 22
+* Se escogio como dispositivo un Nexus 5 de caracteristicas virtuales con nivel de API 22
 
 * A continuación se encuentra el link del video de los pasos realizados por las pruebas ROBO
 
