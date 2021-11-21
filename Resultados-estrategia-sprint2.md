@@ -87,7 +87,7 @@ La aplicación se ve penalizada en aspectos como la Memoria y Red cuando las lis
 
 
 | No Issue | Nombre Issue |Link|
-|:--|:--|
+|:--|:--|:--|
 | 66 |  Fix Scrollview Collectors| [https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/66](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/66)|
 | 67 | Fix Scrollview Albums |[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/67](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/67)|
 | 68 | Caching implementation Collectors |[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/68](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/68)|
