@@ -18,6 +18,7 @@
   - [Diseño arquitectónico](Diseño-arquitectonico-sprint-2)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint2)
   - [Resultados estrategia de pruebas](Resultados-estrategia-sprint2)
+- [Resultados estrategia de pruebas](Resultados2-estrategia-sprint2)
 - [Sprint 3](Sprint-3)
   - [Sesiones síncronas](Sesiones-sincronas-sprint3)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint3)
