@@ -43,6 +43,8 @@ Enlace al [vídeo](https://youtu.be/FiIgqdVSX8c)
 
 TODO
 
+## Pruebas de Perfilamiento
+
 ### Parámetros, pasos y eventos
 
 - Se procedió a observar distintos eventos en la aplicación en 3 dispositivos diferentes para detectar posibles areas de mejoras u optimizaciones a se realizadas.
