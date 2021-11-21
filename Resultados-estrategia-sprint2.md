@@ -36,6 +36,8 @@ Enlace al [vídeo](https://youtu.be/FiIgqdVSX8c)
 
     ![accesibilidad_problemas](./images/problemas_accesibilidad.png)
 
+    ![img_accesibilidad](./images/img_accesibilidad.png)
+
 
 ## Pruebas E2E con Espresso
 
