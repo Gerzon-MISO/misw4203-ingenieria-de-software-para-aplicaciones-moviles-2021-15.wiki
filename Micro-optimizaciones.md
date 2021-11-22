@@ -4,6 +4,8 @@ Para las micro-optimizaciones hicimos uso de la herramienta lint del IDE android
 
 Se realizo el análisis de código estático, obteniendo los siguientes resultados:
 
+![Inspección Inicial](./images/inspect_code.png)
+
 Nos centramos en resolver la mayor cantidad de errores y warnings encontrados por la aplicación principalmente en la categoría **Performance**, dentro de estas mejoras se resaltan los siguientes tipos:
 
 ### Unused resources
@@ -29,6 +31,8 @@ Commit: https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-apli
 Commit: https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/tree/adafa293d91455a7c0892923b776274345c1ceae
 
 En la siguiente imagen se evidencia los resultados del análisis luego de las optimizaciones.
+
+![Inspección Final](./images/inspect_code_after.png)
 
 reduciendo los warnings de 28 a XXXXXX y con 0 errores.
 
