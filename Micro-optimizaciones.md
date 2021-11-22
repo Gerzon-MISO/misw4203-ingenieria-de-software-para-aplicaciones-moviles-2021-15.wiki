@@ -41,7 +41,7 @@ Se creo una rama como evidencia de estos ajustes que agrupa los commits relacion
 
 ## Uso de buenas practicas
 
-Durante la implementación del sprint 2, se hizo uso de buenas practicas vistas en el curso tales como:
+Durante la implementación del sprint 2, se hizo uso de buenas practicas vistas en el curso tales, para el optimo uso del consumo de memoria y evitar ANRs:
 
 * Optimizar el uso de imágenes en las listas en tamaño y también en la librería Picasso.
 * Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas.
