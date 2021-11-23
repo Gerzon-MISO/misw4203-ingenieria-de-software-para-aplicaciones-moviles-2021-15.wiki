@@ -19,6 +19,7 @@
   - [Estrategia de pruebas](Estrategia-pruebas-sprint2)
   - [Resultados estrategia de pruebas](Resultados-estrategia-sprint2)
   - [Micro-optimizaciones](Micro-optimizaciones)
+  - [Retrospectiva](Retrospectiva-Sprint-2)
 - [Sprint 3](Sprint-3)
   - [Sesiones síncronas](Sesiones-sincronas-sprint3)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint3)
