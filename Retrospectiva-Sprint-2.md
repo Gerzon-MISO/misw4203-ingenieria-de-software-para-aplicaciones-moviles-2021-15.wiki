@@ -1,0 +1,19 @@
+Para la realización de la retrospectiva del Sprint 2, nos basamos en las auto y co-evaluación realizadas por el equipo y consolidamos los resultados haciendo uso del modelo de retrospectiva Starfish.
+
+Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lhJvF3Q=/)
+
+## Resultados:
+![Retrospectiva]()
+
+### Compromisos.
+* 
+* 
+
+### Acciones de mejora.
+* 
+* 
+
+# Burn down chart
+![Retrospectiva]()
+
+# Reflexión de la estimación de la iteración 2
