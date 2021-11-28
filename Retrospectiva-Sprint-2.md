@@ -14,6 +14,6 @@ Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lhJv
 * 
 
 # Burn down chart
-![Retrospectiva](https://imgur.com/LtNDP0D)
+![Retrospectiva](https://imgur.com/LtNDP0D.jpg)
 
 # Reflexión de la estimación de la iteración 2
