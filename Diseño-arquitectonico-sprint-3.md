@@ -1,4 +1,4 @@
-# v2.0
+# v3.0
 
 ## Diseño arquitectónico
 
@@ -18,4 +18,4 @@
 
 ## Modelo de GUI
 
-![Diseño arquitectónico]()
+![Diseño arquitectónico](./images/diagrama_ui.jpg)
