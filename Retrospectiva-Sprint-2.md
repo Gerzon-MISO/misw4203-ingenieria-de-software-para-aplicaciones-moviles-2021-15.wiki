@@ -19,3 +19,10 @@ Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lhJv
 ![Retrospectiva](https://imgur.com/LtNDP0D.jpg)
 
 # Reflexión de la estimación de la iteración 2
+
+Como reflexiones de la estimación de la iteración se resaltan las siguientes:
+
+* El equipo al tener un mayor conocimiento del lenguaje realiza las actividades en menor tiempo y con mejor calidad.
+* Con relación a los tiempos hubo un menor esfuerzo por parte del equipo con relación a interacciones anteriores, teniendo tiempos mas cercanos a los establecidos en la planning.
+* En esta interacción se estimaron tiempos para actividades tales como pruebas de perfilamiento y pruiebas de rendimiento, lo que no significo tiempos extras durante el sprint.
+* Por ultimo se mantiene la misma metodología para la planificación de las actividades, teniendo ya un grado de incertidumbre mas bajo al momento de calcular los tiempos requeridos para las diferentes actividades.
