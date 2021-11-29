@@ -18,4 +18,4 @@
 
 ## Modelo de GUI
 
-![Diseño arquitectónico]()
+![Diseño arquitectónico](./images/diagrama_ui.jpg)
