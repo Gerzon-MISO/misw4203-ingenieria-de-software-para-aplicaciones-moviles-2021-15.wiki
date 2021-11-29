@@ -2,7 +2,7 @@
 
 ## Diseño arquitectónico
 
-![Diseño arquitectónico](./images/diseno_arquitectonico_2.png)
+![Diseño arquitectónico](./images/diseno_arquitectonico_3.png)
 
 ## Diagrama de contexto
 
@@ -18,4 +18,4 @@
 
 ## Modelo de GUI
 
-![Diseño arquitectónico](./images/diagrama_ui.jpg)
+![Diseño arquitectónico]()
