@@ -3,7 +3,7 @@ Para la realización de la retrospectiva del Sprint 2, nos basamos en las auto y
 Enlace a Miro de la [retrospectiva starfish](https://miro.com/app/board/o9J_lhJvF3Q=/)
 
 ## Resultados:
-![Retrospectiva]()
+![Retrospectiva](/images/retrospective-starfish_3.jpg)
 
 ### Compromisos.
 * 
