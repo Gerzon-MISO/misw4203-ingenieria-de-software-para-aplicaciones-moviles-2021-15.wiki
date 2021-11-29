@@ -22,4 +22,5 @@
   - [Retrospectiva](Retrospectiva-Sprint-2)
 - [Sprint 3](Sprint-3)
   - [Sesiones síncronas](Sesiones-sincronas-sprint3)
+  - [Diseño arquitectónico](Diseño-arquitectonico-sprint-3)
   - [Estrategia de pruebas](Estrategia-pruebas-sprint3)
