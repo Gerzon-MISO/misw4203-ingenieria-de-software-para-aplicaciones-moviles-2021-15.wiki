@@ -129,7 +129,7 @@ De acuerdo con los resultados obtenidos en la pruebas realizadas se concluye lo 
 
 
 | No Issue | Nombre Issue |Link|
-|:--|:--|
+|:--|:--|:--|
 | 79 |  Optimizaciones en Carga de Álbumes (Threading ) | [https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/79](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/79)|
 
 > * El issue #79 se añadirá al Milestone del próximo sprint.
