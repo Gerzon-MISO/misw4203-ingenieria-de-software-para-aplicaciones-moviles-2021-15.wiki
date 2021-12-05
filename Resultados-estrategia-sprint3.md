@@ -2,9 +2,10 @@
 
 ## Pruebas Funcionales de aceptación
 
-Se deja evidencia de la ejecución de las pruebas funcionales de las Historias de usuario HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album) en un dispositivo físico, instalando la aplicación desde el APK generado en el release v3.0.
+Se deja evidencia de la ejecución de las pruebas funcionales de las Historias de usuario HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album) en un dispositivo físico, instalando la aplicación desde el APK que fue generado en el release v3.0.
 
 Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
+
 
 ## Pruebas ROBO de perfilamiento
 
@@ -51,6 +52,9 @@ Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
 
 ## Pruebas E2E con Espresso
 
+Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album), obteniendo las siguientes evidencias sobre la ejecución en el IDE con un dispositivo emulado. 
+
+Enlace al [vídeo]()
 
 ## Pruebas de Perfilamiento
 
