@@ -45,7 +45,7 @@ Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las
 
 Enlace al [vídeo](https://youtu.be/XainpCz0l5k)
 
-## Pruebas de Perfilamiento
+## Pruebas realizadas en el Profiler de Android Studio
 
 ### Parámetros, pasos y eventos
 
@@ -56,7 +56,6 @@ Enlace al [vídeo](https://youtu.be/XainpCz0l5k)
 |:--|:--|
 | Emulador de Android |  API 30|
 |  Xiaomi K20 Pro|  API 28 |
-| SM-G610M | API 24 |
 | Mi 10T | API 26 |
 
 - Posteriormente se observaron los resultados y se compararon las gráficas proporcionadas por el Profiler.
@@ -66,38 +65,80 @@ Enlace al [vídeo](https://youtu.be/XainpCz0l5k)
 
 Los eventos probados por Historias de Usuario fueron los siguientes:
 
+#### HU01 Consultar el catálogo de álbumes
 
-| HU|  Descripción|  Observaciones|
+| Evento | Descripción  |  Observaciones |
 |:--|:--|:--|
-|  01|  Se ingresa a la vista de Álbumes cargando la lista del RecycleView| No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Sin Embargo, se observa que el scroll de items en la lista no funciona de manera adecuada.|
-|  01-AD1|  Se ingresa a la vista de Álbumes cargando una lista de mas álbumes con imágenes de alta resolución| No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Pero aumenta considerablemente el uso de Red en la aplicación y se observan picos de uso en los cambios de pestañas.|
-|  02|  Se ingresa al  detalle de Álbumes cargando sus componentes. Ej. Lista de Canciones| No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Se observa también cierto retraso al navegar por el ScrollView.  En este caso se observa un aumento en el uso de RAM y RED.|
-|  03|  Se ingresa a la vista de Artistas | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria.|
-|  05|  Se ingresa a la vista de listado de Coleccionistas |  No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Se observa un aumento en la actividad de CPU y Red al cambiar entre pestañas debido a la carga de datos.|
-|  08|  Se ingresa evento para asociar track con álbum | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. |
+| Inicio de Aplicación | La aplicación se inicia y se carga directamente la lista de álbumes |  No se observan posibles bugs o leaks. |
+| Scroll en Álbumes | Se realiza un scroll a través de la lista de álbumes  | No se observan posibles bugs o leaks.  |
 
-> Nota #1 : Se observa una relación en el aumento de uso de Energía en el dispositivo proporcional al número de peticiones web ejecutadas en los eventos. Y se decide optimizar el consumo del API que tiene la aplicación.
+#### HU02 Consultar la información detallada de un álbum
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingreso a la vista detalle| Se ingresa desde algún album de la lista a la vista detalle | No se observan posibles bugs o leaks. |
+| Salida vista detalle| Se regresa desde la vista detalle al listado correspondiente |  No se observan posibles bugs o leaks. |
 
+
+#### HU03 Consultar listado de Artistas
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingreso a la vista de artistas| Se ingresa a la vista de artistas a través del menú bar | No se observan posibles bugs o leaks. |
+| Salida vista de artistas | Se cambia a otra vista utilizando el menú | No se observan posibles bugs o leaks. |
+
+#### HU04 Consultar la información detallada de un artista
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingreso a la vista detalle de artista| Se ingresa desde algún artista de la lista a la vista detalle | No se observan posibles bugs o leaks. |
+| Salida vista detalle de artista| Se regresa desde la vista detalle al listado correspondiente | No se observan posibles bugs o leaks.  |
+
+#### HU05 Consultar listado de coleccionistas
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingreso a la vista de coleccionistas| Se ingresa a la vista de coleccionistas a través del menú bar | En esta tarea se observa un mayor consumo en el CPU pero solo en el emulador. No se observan posibles bugs o leaks.|
+| Salida vista de coleccionistas | Se cambia a otra vista utilizando el menú | No se observan posibles bugs o leaks. |
+
+#### HU06 Consulta la información detallada de coleccionistas
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingreso a la vista detalle de coleccionistas| Se ingresa desde algún coleccionista de la lista a la vista detalle | No se observan posibles bugs o leaks. |
+| Salida vista detalle de coleccionista| Se regresa desde la vista detalle al listado correspondiente | No se observan posibles bugs o leaks. |
+
+#### HU07 Crear un álbum
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingresar a vista de creación de álbum| Se ingresa a la vista mediante el botón de crear álbum| No se observan posibles bugs o leaks.|
+|Ingreso datos de Álbum| Se llenan los campos correspondientes en los formularios|No se observan posibles bugs o leaks.|
+|Creación de Álbum| Se da click en crear álbum con datos válidos| Se observa un aumento en el uso de memoria. No se observan posibles bugs o leaks.|
+| Error creación | Se procede a hacer click en el botón de crear con 1 o más datos inválidos|No se observan posibles bugs o leaks.|
+
+#### HU08 Asociar track a álbum
+| Evento | Descripción  |  Observaciones |
+|:--|:--|:--|
+|Ingresar a vista de asociar track| Se ingresa a la vista mediante el botón de agregar track| No se observan posibles bugs o leaks. |
+|Ingreso datos de Track | Se llenan los campos correspondientes en los formularios| No se observan posibles bugs o leaks. |
+|Creación de Track en álbum| Se da click en crear track con datos válidos|  Se observa un aumento en el uso de memoria .No se observan posibles bugs o leaks.|
+| Error creación | Se procede a hacer click en el botón de crear con 1 o más datos inválidos| No se observan posibles bugs o leaks. |
 
 ### Conclusiones e Issues
 
-La aplicación se ve penalizada en aspectos como la Memoria y Red cuando las listas de items tienden a ser grandes en cualquiera de las vistas. Por lo que se considera necesario en general las siguientes acciones para mejorar el comportamiento:
+De acuerdo con los resultados obtenidos en la pruebas realizadas se concluye lo siguiente:
 
-- Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas.
-- Optimizar el uso de imágenes en las listas en tamaño y también en la librería Picasso.
-- Aplicar Corrutinas en las listas donde se prevee tener una grand cantidad de Items como Coleccionistas y Álbumes.
-- Fixes en el Uso de los Scrollview que se encuentran anidados ya que con pocos items la lista no scrollea de manera correcta y se sospecha que esto también puede causar problemas de rendimiento con una lista mas grande.
+- El consumo de memoria navegando en las distintas HU implementadas es estable por lo que no se observan posibles leaks de memoria. Sin embargo la aplicación utiliza siempre una cantidad considerable de memoria ~150 MB
+- Las listas son las vistas que hacen mas uso de recursos dentro de nuestra aplicación. Se observa esto principalmente en la lista de álbumes donde aún no se ha hecho uso de prácticas como threading para realizar un manejo mas óptimo de las tareas asíncronas.
+- El consumo de red es menor a comparación con los resultados del sprint pasado gracias a las tácticas de caching aplicadas en álbumes y coleccionistas.
 
 
 | No Issue | Nombre Issue |Link|
-|:--|:--|:--|
-| 66 |  Fix Scrollview Collectors| [https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/66](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/66)|
-| 67 | Fix Scrollview Albums |[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/67](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/67)|
-| 68 | Caching implementation Collectors |[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/68](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/68)|
-|  69|  Caching implementation Collectors|[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/69](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/69)|
-|70|Implementar Corrutinas en Album Loading|[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/70](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/70)|
-|71|Implementar Corrutinas en Collectors Loading|[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/71](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/71)|
-|72|Implementación de Optimizaciones para la Carga de Imágenes *|[https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/72](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/72)|
-> * El issue de optimización para carga de imágenes se pospondrá al siguiente sprint ya que aún no se tiene control sobre el tipo de imágenes que se ingresan a la aplicación y sera implementado en las HU del 3er sprint.
+|:--|:--|
+| 79 |  Optimizaciones en Carga de Álbumes (Threading ) | [https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/79](https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/issues/79)|
+
+> * El issue #79 se añadirá al Milestone del próximo sprint.
+
+
+### Evidencias 
+
+|Evidencia| Link|
+|:--|:--|
+|Capturas de Pantalla|[https://uniandes-my.sharepoint.com/:f:/g/personal/d_larios_uniandes_edu_co/EpY5gXNnceJMsuhGqq2iaMMBhbwKy3OvSqIicsXWyPWX0Q?e=E2liAP](https://uniandes-my.sharepoint.com/:f:/g/personal/d_larios_uniandes_edu_co/EpY5gXNnceJMsuhGqq2iaMMBhbwKy3OvSqIicsXWyPWX0Q?e=E2liAP)|
 
 Ver anexo con imagenes del perfilamiento: https://uniandes-my.sharepoint.com/:w:/g/personal/ef_luna442_uniandes_edu_co/ERWAwZIjVOBKqnP8JHDTb84Blwv4eeSmMj9aEU-CHaauwA
