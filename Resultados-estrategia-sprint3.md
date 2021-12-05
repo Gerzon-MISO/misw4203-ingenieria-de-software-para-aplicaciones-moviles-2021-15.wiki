@@ -2,9 +2,10 @@
 
 ## Pruebas Funcionales de aceptación
 
-Se deja evidencia de la ejecución de las pruebas funcionales de las Historias de usuario HU03 (Listar Artistas), HU05 (Listar coleccionistas) y HU08 (Asociar tracks a un album) en un dispositivo físico, instalando la aplicación desde el APK generado en el release v2.0.
+Se deja evidencia de la ejecución de las pruebas funcionales de las Historias de usuario HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album) en un dispositivo físico, instalando la aplicación desde el APK que fue generado en el release v3.0.
 
-Enlace al [vídeo](https://youtu.be/FiIgqdVSX8c)
+Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
+
 
 ## Pruebas ROBO de perfilamiento
 
