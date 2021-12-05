@@ -42,7 +42,7 @@ Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
 
 ## Pruebas E2E con Espresso
 
-Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las HU03 (Lista de artistas), HU05 (Lista de colecionistas) y HU08 (Asociar un track a un álbum), obteniendo las siguientes evidencias sobre la ejecución en el IDE. 
+Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album), obteniendo las siguientes evidencias sobre la ejecución en el IDE con un dispositivo emulado. 
 
 Enlace al [vídeo](https://youtu.be/XainpCz0l5k)
 
