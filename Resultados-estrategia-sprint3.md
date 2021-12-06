@@ -7,7 +7,7 @@ Se deja evidencia de la ejecución de las pruebas funcionales de las Historias d
 Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
 
 
-## Pruebas ROBO de perfilamiento
+## Pruebas exploratorias y sistematicas
 
 
 #### Parametros, pasos y/o eventos
@@ -25,15 +25,21 @@ Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
 * También se pueden resumir los estados o pasos realizados en las pruebas con el siguiente diagrama:
     ![V3_ROBO_STEPS](./images/robo_sprint_3.png)
 
-#### Metricas
+#### Métricas
 
 * Las pruebas arrojaron resultados favorables y sin issues significativos. Se realizaron en total 234 acciones y se visitaron 38 pantallas en total. Lo anterior se puede corroborar en el siguiente link, el cual contiene todos los registros de los eventos realizados:
     Enlace los [registros](./files/v3_testlab_logs.txt)
 
-* Las estadisticas de rendimiento en dispositivos virtuales no son compatibles con Test lab. Por lo anterior, y para conocer mas a detalle sobre éstas metricas, remitirse a la sección de pruebas de perfilamiento realizados en Android-Studio.
+* Las estadísticas de rendimiento en dispositivos virtuales no son compatibles con Test lab. Por lo anterior, y para conocer mas a detalle sobre éstas métricas, remitirse a la sección de pruebas de perfilamiento realizados en Android-Studio.
     ![no_metrics](./images/no_metrics_firebase.png)
 
-* Se encontraron 12 problemas menores relacionados al atributo de accesibilidad de la aplicación. Adicionalmente tambien se puede observar el resultado de 6 advertencias relacionadas a tamaño de objetivos tactiles y 2 de etiquetas de contenido.
+## Análisis de accesibilidad
+
+Se realizo un análisis de la accesibilidad de la aplicación con diferentes herramientas las cuales se relacionan a continuación:
+
+### ROBO
+
+Se encontraron 12 problemas menores relacionados al atributo de accesibilidad de la aplicación. Adicionalmente tambien se puede observar el resultado de 6 advertencias relacionadas a tamaño de objetivos tactiles y 2 de etiquetas de contenido.
 
     ![accesibilidad_problemas](./images/resultados_boto_acc_s3.png)
 
@@ -48,6 +54,17 @@ Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
     * Algunos textos se sobreponen con la imagen por defecto de portada de album, siendo estos dos de colores similares. Esto solo ocurre mientras la imagen final carga y reemplaza la de defecto, permitiendo que el texto sea legible.
     * Etiquetas de contenido del menu de navegación se repite con el titulo de la ventana o fragmento al momento de listar cada uno de los modelos principales (Artista, coleccionista y album), cosa que como desarrolladores no consideramos un issue de accesibilidad, ya que el titulo ayuda a identificar el estado de la aplicación en cuanto a navegación se refiere.
 
+### Lint
+
+Con la herramienta Lint se identifico una advertencia de accesibilidad la cual fue corregida y se registra bajo el siguiente commit:
+
+https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/commit/97a8ffaef207ca4c8b1e9f7485d759cd461a5340
+
+### Accessibility Scanner
+
+Se ejecuta el análisis de accesibilidad haciendo uso de la aplicación de prueba de accesibilidadtomar para identificar oportunidades de mejora y permitir que a la aplicación tener una mayor accesibilidad y garantizar el uso a usuarios con algún tipo de limitación.
+
+Los resultados de este análisis se plasmaron en el siguiente [documento](./files/Reporte_Vinyls.pdf "documento de accesibilidad")
 
 
 ## Pruebas E2E con Espresso
