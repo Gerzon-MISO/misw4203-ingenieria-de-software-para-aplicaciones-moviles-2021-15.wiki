@@ -34,7 +34,7 @@ Se creo una rama como evidencia de estos ajustes que agrupa los commits relacion
 
 ## Uso de buenas practicas
 
-Durante la implementación del sprint 3, se hizo continuo con el uso de buenas practicas vistas en el curso, para el optimo uso del **consumo de memoria** y evitar **ANRs**:
+Durante la implementación del sprint 3, se continuo con el uso de buenas practicas vistas en el curso, para el optimo uso del **consumo de memoria** y evitar **ANRs**, tales como:
 
 * Optimizar el uso de imágenes en las listas en tamaño y también en la librería Picasso.
 * Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas.
