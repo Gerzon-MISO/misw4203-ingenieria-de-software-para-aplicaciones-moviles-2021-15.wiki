@@ -39,7 +39,7 @@ Se realizo un análisis de la accesibilidad de la aplicación con diferentes her
 
 ### ROBO
 
-Se encontraron 12 problemas menores relacionados al atributo de accesibilidad de la aplicación. Adicionalmente tambien se puede observar el resultado de 6 advertencias relacionadas a tamaño de objetivos tactiles y 2 de etiquetas de contenido.
+* Se encontraron 12 problemas menores relacionados al atributo de accesibilidad de la aplicación. Adicionalmente tambien se puede observar el resultado de 6 advertencias relacionadas a tamaño de objetivos tactiles y 2 de etiquetas de contenido.
 
     ![accesibilidad_problemas](./images/resultados_boto_acc_s3.png)
 
