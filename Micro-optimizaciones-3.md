@@ -25,7 +25,7 @@ Se identifico gracias al análisis una advertencia a nivel de accesibilidad, la 
 > Commit: https://github.com/Gerzon-MISO/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/commit/97a8ffaef207ca4c8b1e9f7485d759cd461a5340
 
 
-![Inspección Final](./images/lint_2.png)
+![Inspección Final](./images/lin2_2.png)
 
 Se logro eliminar los warnings de la categoria performance en un **15%** pasando de 14 a 12 y adicional se corrige la advertencia que se presentaba a nivel de accesibilidad. Las 12 warnings restantes se mantienen ya que la corrección de estas pueden afectar el funcionamiento actual de la aplicación.
 

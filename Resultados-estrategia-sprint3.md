@@ -54,7 +54,7 @@ Enlace al [vídeo](https://youtu.be/20IE6pou3Zc)
 
 Se realizan las pruebas E2E con Espresso con resultados satisfactorios, para las HU04 (Consultar la información detallada de un artista), HU06 (Consultar información detallada de coleccionista) y HU07 (Crear album), obteniendo las siguientes evidencias sobre la ejecución en el IDE con un dispositivo emulado. 
 
-Enlace al [vídeo](https://youtu.be/L1tsc4wrw-U)
+Enlace al [vídeo](https://youtu.be/7U33vRIyNAY)
 
 ## Pruebas realizadas en el Profiler de Android Studio
 
