@@ -152,4 +152,3 @@ De acuerdo con los resultados obtenidos en la pruebas realizadas se concluye lo 
 |:--|:--|
 |Capturas de Pantalla|[https://uniandes-my.sharepoint.com/:f:/g/personal/d_larios_uniandes_edu_co/EpY5gXNnceJMsuhGqq2iaMMBhbwKy3OvSqIicsXWyPWX0Q?e=E2liAP](https://uniandes-my.sharepoint.com/:f:/g/personal/d_larios_uniandes_edu_co/EpY5gXNnceJMsuhGqq2iaMMBhbwKy3OvSqIicsXWyPWX0Q?e=E2liAP)|
 
-### Conclusiones e Issues
